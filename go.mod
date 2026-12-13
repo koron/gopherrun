@@ -3,8 +3,8 @@ module github.com/koron/gopherrun
 go 1.26.0
 
 require (
-	github.com/hajimehoshi/ebiten/v2 v2.10.6
-	golang.org/x/image v0.48.0
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
+	golang.org/x/image v0.49.0
 )
 
 require (
@@ -16,5 +16,5 @@ require (
 	github.com/jfreymuth/pulse v0.1.3 // indirect
 	github.com/jfreymuth/vorbis v1.0.2 // indirect
 	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
